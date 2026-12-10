@@ -1,23 +1,28 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Time Served Privacy Policy</title>
 <style>body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;color:#222}h1,h2{line-height:1.25}</style></head><body>
 <h1>Time Served: Privacy Policy</h1>
-<p>Last updated: December 10, 2026</p>
+<p>Last updated: December 11, 2026</p>
 <p>Time Served is an Android app for keeping your own record of office attendance, hours and leave. This policy explains what the app does with your information. The short version: your records stay on your phone, the app has no account, and the developer never receives your data.</p>
 <h2>Information the app stores</h2>
-<p>Check-in and check-out times and breaks, leave and holiday entries, written notes, voice notes, your saved office location, your office Wi-Fi network name and your settings. All of it is stored only on your device, in the app's private storage. The developer does not receive it, and the app does not upload it.</p>
+<p>Check-in and check-out times and breaks, leave and holiday entries, written notes, voice notes, your saved office location, your settings, and the Wi-Fi details described below. All of it is stored only on your device, in the app's private storage. The developer does not receive it, and the app does not upload it.</p>
+<p>For the optional office Wi-Fi signal the app stores two separate things:</p>
+<ul>
+<li><strong>Network address fields</strong>, which are what the app actually recognises your office network by: the local subnet (for example 192.168.1.0/24), the gateway address, the DNS server addresses and the IPv6 prefix the phone reports for that Wi-Fi. These are private addresses on your own network. They are saved on your phone only, and they are what lets the app work with Location switched off.</li>
+<li><strong>The network name (SSID), only when Android lets the app read it.</strong> Android hides the name from apps that are not allowed Location, so the name is optional: it is kept as a hint and is never required. If it was never readable, nothing is stored for it.</li>
+</ul>
 <h2>No account, no tracking</h2>
 <p>The app has no sign-in, no ads, no analytics, no third-party tracking tools and no cloud backup. The developer collects no data from the app.</p>
 <h2>How check-in works, and what each signal reads</h2>
 <p>You can turn on any of three signals, and each works on its own. Nothing is logged unless you turn that signal on, and every automatic entry stays editable.</p>
 <ul>
-<li>Office Wi-Fi (optional): the app reads the name of the Wi-Fi network your phone is connected to, and compares it with the office network you saved once. It records a check-in when you join that network and a check-out after you have been off it for a while. The network name is read on your device and is not sent anywhere.</li>
+<li>Office Wi-Fi (optional): when you save your office network once, the app records the address fields of that Wi-Fi (subnet, gateway, DNS servers, IPv6 prefix) and, if Android allows it, the network name. Later it compares the Wi-Fi you are on with what it saved, and records a check-in when you are on that network and a check-out after you have been off it for a while. All of this is compared on your phone and is never sent anywhere. Location can stay off: the address fields need no permission. If the network only partly matches what was saved, or its address changes (a new router, a new DHCP range, a new access point), the app does not log anything by itself: it asks you to confirm the network, and you can always log in or out by hand. Two different networks that share the same private subnet and gateway look identical to any app when Android hides the name, which is why the confirmation step exists.</li>
 <li>NFC card tap (optional): if you save an NFC card, tapping it on the back of your phone logs a check-in or check-out. The app only reads the card's identifier and stores it on your phone. It cannot open doors, charge the card or write anything to it.</li>
 <li>Location (optional): precise location is used on your device only, to detect arriving at or leaving the office you saved (an Android proximity alert around that point; background location is requested only for that), and for a one-time fix when you save your office. Automatic checks run Monday to Friday only. Your location is not sent to the developer or anyone else.</li>
 </ul>
 <h2>Permissions</h2>
 <ul>
-<li>Nearby Wi-Fi devices (optional): lets the app read the name of the Wi-Fi network you are on, so it can recognise your office network. The name stays on your phone.</li>
-<li>Location (optional): used as described above for the office area, and because Android only reveals a Wi-Fi network name to apps that are allowed location. Location is never sent anywhere.</li>
+<li>Nearby Wi-Fi devices (optional): lets the app read the name of the Wi-Fi network you are on. The name is only a hint and is not needed to recognise your office network; the app works without this permission. The name stays on your phone.</li>
+<li>Location (optional): used only for the office area described above. The Wi-Fi signal does not need it: Android hides the Wi-Fi name from apps without Location, so without Location the app recognises your office network by its address fields instead. Location is never sent anywhere.</li>
 <li>NFC (optional): used only while the app is open, to read a card you have saved for check-in.</li>
 <li>Microphone (optional): used only for voice notes. Audio is recorded only while you tap record, saved as .m4a files in the app's private storage, and can be deleted in the app.</li>
 <li>Notifications: for reminders and check-in alerts.</li>
@@ -25,13 +30,13 @@
 <li>Run at startup: to restore your reminders and your automatic checks after the phone restarts.</li>
 </ul>
 <h2>Diagnostics</h2>
-<p>Settings &gt; About &amp; help has a diagnostics section that shows what the phone reports about its networks, permissions and the last Wi-Fi read, and any crash trace the app captured. It stays on your phone. Nothing is sent automatically; you can export it to a file or copy it, and it leaves the phone only if you send it yourself.</p>
+<p>Settings &gt; About &amp; help has a diagnostics section that shows what the phone reports about its networks and permissions, the last Wi-Fi read, and any crash trace the app captured. That includes the network address fields described above (subnet, gateway, DNS servers, IPv6 prefix), which networks the app has saved, and whether the current network matches them. It stays on your phone. Nothing is sent automatically; you can export it to a file or copy it, and it leaves the phone only if you send it yourself. If you send an exported diagnostics file to anyone, it contains those private network addresses and your saved network names.</p>
 <h2>Export and import</h2>
 <p>In Settings &gt; Privacy, "Export everything (CSV)" opens the Android save dialog and you choose where the file goes. The CSV contains your daily check-in and check-out times, breaks, holidays, leave types and balances, and planned leave. Written notes and voice notes are not included. The app never uploads the file. Once saved, the CSV is outside the app: uninstalling the app or clearing its storage does not delete it, and keeping or sharing any copy (including in cloud storage) is your choice. Import reads a CSV you pick and replaces your records after a confirmation screen.</p>
 <h2>Sharing</h2>
 <p>The app does not sell or share your information with anyone, and the developer collects no data from it.</p>
 <h2>Deleting your data</h2>
-<p>Remove your office location, Wi-Fi or card in the app settings, or clear the app's storage or uninstall the app in Android settings. This deletes all data the app holds, including voice notes. Export first if you want a copy. Exported files and any copies of them are separate from the app and must be deleted by you.</p>
+<p>Remove your office location, saved office Wi-Fi or card in the app settings, or clear the app's storage or uninstall the app in Android settings. This deletes all data the app holds, including voice notes. Export first if you want a copy. Exported files and any copies of them are separate from the app and must be deleted by you.</p>
 <h2>Children</h2>
 <p>The app is not directed at children under 13.</p>
 <h2>Changes</h2>
